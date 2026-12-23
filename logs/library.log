@@ -1,0 +1,12 @@
+2026-12-22 12:43:49,653 - INFO - Book added: author
+2026-12-22 12:44:28,354 - INFO - Book added: Python
+2026-12-22 12:44:28,356 - ERROR - Issue book failed: Book not found.
+2026-12-22 12:44:28,357 - INFO - Book added: Python
+2026-12-22 12:44:28,357 - ERROR - Add book failed: Book ID already exists.
+2026-12-22 12:44:28,358 - ERROR - Add book failed: All fields are required.
+2026-12-22 12:44:28,359 - INFO - Book added: Python
+2026-12-22 12:44:28,359 - INFO - Book issued: 101
+2026-12-22 12:44:28,360 - INFO - Book added: Python
+2026-12-22 12:44:28,361 - INFO - Book issued: 101
+2026-12-22 12:44:28,361 - INFO - Book returned: 101
+2026-12-22 12:44:28,361 - INFO - Book added: Python
